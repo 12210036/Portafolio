@@ -1,0 +1,53 @@
+#portafolio{
+    text-align: center;
+    font-size: 50px;
+    padding: 0px;
+    margin: 0px;
+}
+#quien_container,
+#Proyectos_container,
+#perfil_container {
+
+  padding: 16px;
+  border: 1px solid #a2a9b1;
+  border-radius: 6px;
+  overflow: auto; /* Mantiene la imagen dentro del borde si el texto es corto */
+  line-height: 1.6;
+  margin-bottom: 10px;
+  transition: border-color 0.2s ease;
+}
+
+#quien_container:hover,
+#Proyectos_container:hover,
+#perfil_container:hover{
+  border: 1px solid #000000;
+}
+
+#Title_Quien,
+#Title_Proyectos,
+#Title_Perfiles{
+  font-style: italic;
+  font-weight: 600;
+  text-align: left;
+  margin: 0 0 10px 0;
+}
+
+#Body_Quien {
+  font-style: normal;
+  margin: 0;
+}
+
+#quien_imagen {
+  float: right; /* Cámbialo a left si la quieres a la izquierda */
+  width: 230px; /* Tamaño mediano para que conviva bien con el párrafo */
+  height: auto;
+  margin: 4px 0 8px 14px; /* Poco margen para que se sienta pegada al texto, sin chocarse */
+  border-radius: 10px;
+}
+#proyecto_imagen {
+  float: right; /* Cámbialo a left si la quieres a la izquierda */
+  width: 230px; /* Tamaño mediano para que conviva bien con el párrafo */
+  height: auto;
+  margin: 4px 0 8px 14px; /* Poco margen para que se sienta pegada al texto, sin chocarse */
+  border-radius: 10px;
+}
